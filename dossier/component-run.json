@@ -1,0 +1,71 @@
+{
+  "artifact_count": 42,
+  "build": "B03",
+  "digest": "f502f4854338f5209e97d9c705039b5350bbf04cbedd307f2935ae15e15dd6e2",
+  "metrics": {
+    "absorbed_at_interaction": 2,
+    "eligible_masks": 7,
+    "ledger_verified": true,
+    "melt_on_api_change": true,
+    "pdap_masks_satisfied": 7,
+    "replay_bit_exact": true,
+    "rollback_within_cycle": true,
+    "signed_workflows": 5,
+    "unrelated_rules_preserved": true
+  },
+  "mode": "python-reference",
+  "notes": "Helios plastic-track/PDAP/rollback/melt logic on synthetic fixture; signed grammar and trace ledger local evidence only.",
+  "phases": [
+    {
+      "pass": false,
+      "phase": 0,
+      "short_title": "C#/.NET Host $\\leftrightarrow$ C11 Sidecar Wire Contract",
+      "status": "PARTIAL"
+    },
+    {
+      "pass": true,
+      "phase": 1,
+      "short_title": "Plastic Track Implementation (`MacfDistill16`, `SwarmDistill16`, `L4`, `L5 PDAP`)",
+      "status": "PASS"
+    },
+    {
+      "pass": false,
+      "phase": 2,
+      "short_title": "Regime Routing (`0xab`) & Crystallization Promotion Pipeline",
+      "status": "PARTIAL"
+    },
+    {
+      "pass": true,
+      "phase": 3,
+      "short_title": "Bidirectional Melt & Axiom Inversion (Levels 10–11)",
+      "status": "PASS"
+    },
+    {
+      "pass": false,
+      "phase": 4,
+      "short_title": "CartWheel UI Observability & `QJournal` Audit Integration",
+      "status": "PARTIAL"
+    },
+    {
+      "pass": false,
+      "phase": 5,
+      "short_title": "Multi-Session Longitudinal Stress Test",
+      "status": "OPEN"
+    }
+  ],
+  "preflight": "PASS",
+  "probe": "b03_core",
+  "probe_ok": true,
+  "production_hold": true,
+  "replay": "PASS",
+  "target_misses": [
+    "C# <-> C11 100,000 round-trips p50 < 10 us and zero GC allocations NOT executed (no C#/C11 toolchain); Python pipe reference only",
+    "native PNRG1 workflow latency ~1.77 us NOT measured; Python replay only"
+  ],
+  "tests": {
+    "failed": 0,
+    "log": "logs/pytest.log",
+    "passed": 10,
+    "status": "PASS"
+  }
+}

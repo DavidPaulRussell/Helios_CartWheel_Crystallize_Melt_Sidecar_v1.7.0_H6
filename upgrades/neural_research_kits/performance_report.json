@@ -1,0 +1,42 @@
+{
+  "schema": "neural-upgrade-performance/v1",
+  "build": "B03_Helios_CartWheel_Crystallize_Melt_Sidecar",
+  "workload_source": "build_fixture_affine_records",
+  "vectors": 20,
+  "fixture_parity_vectors": 20,
+  "evaluations_per_trial": 30000,
+  "trials": 3,
+  "affine_law_terms": 6,
+  "baseline_kind": "generic Python per-call term loop (core.py AffineLaw.evaluate equivalent)",
+  "upgraded_kind": "straight-line specialized Python evaluator with memo cache",
+  "bit_exact_parity": true,
+  "compiled_source_lines": 8,
+  "memo_cache_max_entries_used": 20,
+  "baseline_seconds_median": 0.037237,
+  "compiled_seconds_median": 0.017748,
+  "cached_seconds_median": 0.005192,
+  "baseline_qps": 805641.6,
+  "compiled_qps": 1690293.2,
+  "cached_qps": 5777786.3,
+  "speedup_compiled_vs_baseline": 2.098,
+  "speedup_cached_vs_baseline": 7.172,
+  "baseline_runs_seconds": [
+    0.045795,
+    0.037237,
+    0.035056
+  ],
+  "compiled_runs_seconds": [
+    0.024409,
+    0.017494,
+    0.017748
+  ],
+  "cached_runs_seconds": [
+    0.004647,
+    0.005399,
+    0.005192
+  ],
+  "python_version": "3.15.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "kit_application_node_wall_ms": 1160.3,
+  "node_version": "v26.13.1"
+}

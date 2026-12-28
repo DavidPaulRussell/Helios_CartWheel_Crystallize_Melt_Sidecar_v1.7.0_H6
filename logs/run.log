@@ -1,0 +1,5 @@
+In C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\repoagent_pydeps.pth: E:\Users\russe\Desktop\Repo Agents Cache (CSA-PK 2.0)\pydeps does not exist; skipping sys.path append
+[B03] probe ok=True phases=6 digest=f502f4854338f5209e97d9c705039b5350bbf04cbedd307f2935ae15e15dd6e2
+[B03] metrics={"absorbed_at_interaction": 2, "eligible_masks": 7, "ledger_verified": true, "melt_on_api_change": true, "pdap_masks_satisfied": 7, "replay_bit_exact": true, "rollback_within_cycle": true, "signed_workflows": 5, "unrelated_rules_preserved": true}
+[B03] target_miss_1=C# <-> C11 100,000 round-trips p50 < 10 us and zero GC allocations NOT executed (no C#/C11 toolchain); Python pipe reference only
+[B03] target_miss_2=native PNRG1 workflow latency ~1.77 us NOT measured; Python replay only

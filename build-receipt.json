@@ -1,0 +1,98 @@
+{
+  "all_gates_green": false,
+  "artifacts": {
+    "count": 43,
+    "manifest_sha256": "dacfdc75584dfe16a657b3bb0d91c1fd2dc652ea495704ec4461ca0d977bc1cf",
+    "total_bytes": 158023
+  },
+  "build_id": "UMF8S-B03",
+  "digest": "f502f4854338f5209e97d9c705039b5350bbf04cbedd307f2935ae15e15dd6e2",
+  "digest_algorithm": "sha256 canonical json v1 timing-stripped",
+  "execution_id": "B03-refimpl-python-1.0.0",
+  "gate_summary": {
+    "active_gate_phases": 5,
+    "auxiliary_open_phases": 1,
+    "blocked": 0,
+    "open": 0,
+    "partial": 3,
+    "pass": 2
+  },
+  "gates": {
+    "phase_0": {
+      "original_gate_present": true,
+      "pass": false,
+      "status": "PARTIAL"
+    },
+    "phase_1": {
+      "original_gate_present": true,
+      "pass": true,
+      "status": "PASS"
+    },
+    "phase_2": {
+      "original_gate_present": true,
+      "pass": false,
+      "status": "PARTIAL"
+    },
+    "phase_3": {
+      "original_gate_present": true,
+      "pass": true,
+      "status": "PASS"
+    },
+    "phase_4": {
+      "original_gate_present": true,
+      "pass": false,
+      "status": "PARTIAL"
+    },
+    "phase_5": {
+      "original_gate_present": false,
+      "pass": false,
+      "status": "OPEN"
+    }
+  },
+  "mode": "python-reference-on-synthetic-fixtures",
+  "preflight": {
+    "informational_failed": [
+      "c11_compiler_available",
+      "tex_toolchain_available",
+      "verilator_iverilog_available",
+      "tpm_or_hsm_available",
+      "linux_target_available",
+      "cuda_gpu_available"
+    ],
+    "overall": "PASS",
+    "required_checks": 17,
+    "required_ok": 17
+  },
+  "probe": {
+    "name": "b03_core",
+    "ok": true,
+    "target_misses": [
+      "C# <-> C11 100,000 round-trips p50 < 10 us and zero GC allocations NOT executed (no C#/C11 toolchain); Python pipe reference only",
+      "native PNRG1 workflow latency ~1.77 us NOT measured; Python replay only"
+    ]
+  },
+  "production_hold": true,
+  "registry": {
+    "anchors_open": 81,
+    "cards_bound": 1927,
+    "cards_claimed_satisfied": 0,
+    "ff_locations": 12,
+    "paired_locations": 27,
+    "pv_locations": 15
+  },
+  "replay": {
+    "baseline_digest": "f502f4854338f5209e97d9c705039b5350bbf04cbedd307f2935ae15e15dd6e2",
+    "runs": 3,
+    "status": "PASS"
+  },
+  "source_spec": "MPW-UMF-8S-003",
+  "spec_file": "01_Modular_Master_Prompts_001_041/03_Helios_CartWheel_Crystallize_Melt_Sidecar_Master_Prompt_Workflow.md",
+  "spec_sha256": "d612a0619785438b8d34dff99fcfab296122e4ddcacc27682e4de4329fe8ba53",
+  "status": "Python reference implementation executed on synthetic fixtures; honest gate labels; PRODUCTION HOLD remains",
+  "tests": {
+    "failed": 0,
+    "log": "logs/pytest.log",
+    "passed": 10,
+    "status": "PASS"
+  }
+}

@@ -1,0 +1,10 @@
+In C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\repoagent_pydeps.pth: E:\Users\russe\Desktop\Repo Agents Cache (CSA-PK 2.0)\pydeps does not exist; skipping sys.path append
+[B03] cold replay pid=10540 digest=f502f4854338f5209e97d9c705039b5350bbf04cbedd307f2935ae15e15dd6e2 baseline=f502f4854338f5209e97d9c705039b5350bbf04cbedd307f2935ae15e15dd6e2 match=True
+In C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\repoagent_pydeps.pth: E:\Users\russe\Desktop\Repo Agents Cache (CSA-PK 2.0)\pydeps does not exist; skipping sys.path append
+[B03] cold replay pid=26880 digest=f502f4854338f5209e97d9c705039b5350bbf04cbedd307f2935ae15e15dd6e2 baseline=f502f4854338f5209e97d9c705039b5350bbf04cbedd307f2935ae15e15dd6e2 match=True
+
+$ C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\python.exe src\replay_b03.py --out C:\Users\russe\.deepai-code\scratch\2026-12-28-umf-8s-si-complete-portfolio-f22007fa\execution\B03_Helios_CartWheel_Crystallize_Melt_Sidecar\verification\replay\run2\digest.json
+In C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\repoagent_pydeps.pth: E:\Users\russe\Desktop\Repo Agents Cache (CSA-PK 2.0)\pydeps does not exist; skipping sys.path append
+[B03] cold replay pid=25132 digest=f502f4854338f5209e97d9c705039b5350bbf04cbedd307f2935ae15e15dd6e2 baseline=f502f4854338f5209e97d9c705039b5350bbf04cbedd307f2935ae15e15dd6e2 match=True
+
+$ C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\python.exe src\replay_b03.py --out C:\Users\russe\.deepai-code\scratch\2026-12-28-umf-8s-si-complete-portfolio-f22007fa\execution\B03_Helios_CartWheel_Crystallize_Melt_Sidecar\verification\replay\run3\digest.json

@@ -1,0 +1,85 @@
+{
+  "build": "B03",
+  "digest": "f502f4854338f5209e97d9c705039b5350bbf04cbedd307f2935ae15e15dd6e2",
+  "phase_statuses": [
+    {
+      "bound_cards": 156,
+      "criterion": "100,000 consecutive C# $\\leftrightarrow$ C11 `PRP1`/`RCP1` round-trips complete with $p_{50} < 10\\,\\mu\\text{s}$ and zero GC allocations on the C# hot path.",
+      "pass": false,
+      "phase": 0,
+      "status": "PARTIAL"
+    },
+    {
+      "bound_cards": 162,
+      "criterion": "Plastic track absorbs a novel codebase convention in $< 5$ interactions while passing 100% of `L5 PDAP` ablation masks; forced corruption triggers automatic rollback within 1 cycle.",
+      "pass": true,
+      "phase": 1,
+      "status": "PASS"
+    },
+    {
+      "bound_cards": 662,
+      "criterion": "At least 5 real Helios/repo workflows promoted into signed `PNRG1` grammars executing in $\\sim 1.77\\,\\mu\\text{s}$ with 100% bit-exact replay (`QG1`).",
+      "pass": false,
+      "phase": 2,
+      "status": "PARTIAL"
+    },
+    {
+      "bound_cards": 203,
+      "criterion": "Simulated repo API breaking change triggers `ANOMALY_MELT`, absorbs the new API in the plastic track, and re-crystallizes version $v+1$ with zero loss of unrelated crystallized rules.",
+      "pass": true,
+      "phase": 3,
+      "status": "PASS"
+    },
+    {
+      "bound_cards": 444,
+      "criterion": "Full end-to-end UI traceability from developer action $\\to$ `PRP1` $\\to$ `WNT1`/`RCP1` $\\to$ `QJournal` replay.",
+      "pass": false,
+      "phase": 4,
+      "status": "PARTIAL"
+    },
+    {
+      "bound_cards": 300,
+      "criterion": "Auxiliary phase from v2.0 phase crosswalk (no G00 original gate criterion): multi-session longitudinal stress not executed in this pass; PRODUCTION HOLD remains.",
+      "pass": false,
+      "phase": 5,
+      "status": "OPEN"
+    }
+  ],
+  "source_bundle": {
+    "_framework/core.py": "354a6dedf5c87d52afc85228676600498b362ae2625bcfca3cb560577795431d",
+    "_framework/engine.py": "8a46b571206c514cc1b1bb881dbdb9d7d6af73ca4d56ece45d04bf5812efcf9f",
+    "_framework/probes_b03_15.py": "a63c47fc1e9dbb2b320e3811a682005f6a737163c13922977c4595ccf41d658f",
+    "_framework/probes_b16_29.py": "03db29855330d097dbb4e6bcbc32b25b6731440697eebe3315804b4b49abfcf4",
+    "_framework/probes_b30_41_mega.py": "cc20e4b02615444ba3976f88e1fcb3bd1b57e61b5a14d6c4711c8b5da2757d2c",
+    "_framework/profiles.py": "2ac78244420ef83ed675c6ea921b1b8df52e09e065845d9b69aa0a8d6ee79434",
+    "config.json": "2799a3beb4d930331ed02f50d5cc02fd4659da88b227e0c2178a80bd73d187fc",
+    "contract/boundary.schema.json": "6e7247e5d3815c30ad2d44271f649990db21e42354c9bbf2a987f0950dae0a11",
+    "contract/errors.json": "ba4f699dcd7f6f3e9624883ee2dd4dbd2e2f9525d110815d3dcca39096088e9b",
+    "fixtures/expected.jsonl": "8a37caad4e95905404ff6cdfcd449c9e2cfe7177da1f82834ad5569782dac1b9",
+    "src/preflight_b03.py": "d6dd64452faa889c77048d832201a4877f1af53e97609d0c89a7a1f2c9977ccc",
+    "src/replay_b03.py": "0a362290245d5bc9d77d20fe4f91f5fe0446ffbb69137c84d36cf79d9afbd3f1",
+    "src/run_b03.py": "52ba3dff0908fc75b53a66d605a8f8bb0a33f2d9dda01c567c5bdf26007d12ab",
+    "src/write_reports_b03.py": "517bd0955cabb094355acc90e5af6bf094b56f9bee7d725ca4f5aeffe4605414",
+    "tests/test_b03.py": "66b486c952575c1a19336d01ae13820c174062d10ec7c66635b09aec79e4ade6"
+  },
+  "spec_sha256": "d612a0619785438b8d34dff99fcfab296122e4ddcacc27682e4de4329fe8ba53",
+  "stripped_probe": {
+    "metrics": {
+      "absorbed_at_interaction": 2,
+      "eligible_masks": 7,
+      "ledger_verified": true,
+      "melt_on_api_change": true,
+      "pdap_masks_satisfied": 7,
+      "replay_bit_exact": true,
+      "rollback_within_cycle": true,
+      "signed_workflows": 5,
+      "unrelated_rules_preserved": true
+    },
+    "notes": "Helios plastic-track/PDAP/rollback/melt logic on synthetic fixture; signed grammar and trace ledger local evidence only.",
+    "ok": true,
+    "target_misses": [
+      "C# <-> C11 100,000 round-trips p50 < 10 us and zero GC allocations NOT executed (no C#/C11 toolchain); Python pipe reference only",
+      "native PNRG1 workflow latency ~1.77 us NOT measured; Python replay only"
+    ]
+  }
+}

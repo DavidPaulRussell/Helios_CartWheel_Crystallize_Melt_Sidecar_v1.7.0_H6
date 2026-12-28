@@ -1,0 +1,4949 @@
+{
+  "schema": "neural-kit-audit/v7",
+  "build": "B03_Helios_CartWheel_Crystallize_Melt_Sidecar",
+  "package_version": "1.7.0",
+  "release_line": "v1.7.0-neural-kits-hardened",
+  "hardening_revision": "H6",
+  "hash_algorithm": "sha256",
+  "ok": true,
+  "counts": {
+    "files_scanned": 177,
+    "files_hashed": 177,
+    "bytes_scanned": 1582068,
+    "lines_total": 76069,
+    "lines_by_kind": {
+      "gitignore": 14,
+      "md": 2990,
+      "txt": 970,
+      "json": 65416,
+      "yml": 70,
+      "jsonl": 51,
+      "log": 33,
+      "py": 3302,
+      "js": 3223
+    },
+    "json": 58,
+    "jsonl": 2,
+    "jsonl_records": 51,
+    "py": 13,
+    "py_compiled": 13,
+    "js": 26,
+    "js_checked": 26,
+    "yml": 1,
+    "yaml_checked": 1,
+    "csv": 0,
+    "md": 64,
+    "manifests": 4,
+    "markdown_links_checked": 9,
+    "binary_or_other_files": 0,
+    "utf16_text_files": 0,
+    "lines_trailing_ws": 0,
+    "lines_non_ascii": 298,
+    "lines_zero_width": 0,
+    "max_line_length": 674,
+    "files_accounted": 177,
+    "files_unaccounted": 0,
+    "empty_files": 0,
+    "duplicate_content_groups": 36,
+    "duplicate_content_files": 72,
+    "security_findings": 1,
+    "long_lines": 0,
+    "mixed_line_ending_files": 2,
+    "markdown_all_links_checked": 9
+  },
+  "issue_count": 0,
+  "warning_count": 24,
+  "issues": [],
+  "warnings": [
+    {
+      "check": "line_endings",
+      "path": "logs/replay.log",
+      "detail": "mixed line endings (CRLF/LF/CR)"
+    },
+    {
+      "check": "line_endings",
+      "path": "logs/reports.log",
+      "detail": "mixed line endings (CRLF/LF/CR)"
+    },
+    {
+      "check": "security",
+      "path": "upgrades/neural_research_kits/apply_kits.py",
+      "detail": "line 176: use of exec()"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "README.md",
+      "detail": "2 files share SHA-256 598572bc6487...: ['dossier/README.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "config.json",
+      "detail": "2 files share SHA-256 2799a3beb4d9...: ['dossier/config.json']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "decisions.md",
+      "detail": "2 files share SHA-256 8175bc19a929...: ['dossier/decisions.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "failure-cards.md",
+      "detail": "2 files share SHA-256 ed90ae704784...: ['dossier/failure-cards.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "ff_triage.md",
+      "detail": "2 files share SHA-256 11bb2305a7af...: ['dossier/ff_triage.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "handoff.md",
+      "detail": "2 files share SHA-256 b380f04a726a...: ['dossier/handoff.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "hardening.md",
+      "detail": "2 files share SHA-256 57f3cad53e74...: ['dossier/hardening.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "limitations.md",
+      "detail": "2 files share SHA-256 43356c41a23c...: ['dossier/limitations.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "mechanism-design.md",
+      "detail": "2 files share SHA-256 f4b092592960...: ['dossier/mechanism-design.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "next-iteration-plan.md",
+      "detail": "2 files share SHA-256 c58321fa24ab...: ['dossier/next-iteration-plan.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "results.md",
+      "detail": "2 files share SHA-256 1a4949b8be6a...: ['dossier/results.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "resume.md",
+      "detail": "2 files share SHA-256 a81ac3b9e5ba...: ['dossier/resume.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "rollback-register.md",
+      "detail": "2 files share SHA-256 a7aafcf355d7...: ['dossier/rollback-register.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "spec-scope.md",
+      "detail": "2 files share SHA-256 e053e51f3815...: ['dossier/spec-scope.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "task-evidence.md",
+      "detail": "2 files share SHA-256 24e9b6da6f6a...: ['dossier/task-evidence.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "threat-model.md",
+      "detail": "2 files share SHA-256 e27915b257a6...: ['dossier/threat-model.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "dossier/b03_core.json",
+      "detail": "2 files share SHA-256 575319fdbe9a...: ['qualification/b03_core.json']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "dossier/phase_0.json",
+      "detail": "2 files share SHA-256 5ffbd63a8dc9...: ['validation/phase_0.json']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "dossier/phase_0_report.md",
+      "detail": "2 files share SHA-256 7692934d4425...: ['validation/phase_0_report.md']"
+    },
+    {
+      "check": "duplicate_content",
+      "path": "dossier/phase_1.json",
+      "detail": "2 files share SHA-256 79e2008dc5e0...: ['validation/phase_1.json']"
+    },
+    {
+      "check": "line_endings",
+      "path": ".",
+      "detail": "mixed line endings across location: ['crlf', 'lf', 'mixed']"
+    }
+  ],
+  "truncated": {
+    "issues": 0,
+    "warnings": 0
+  },
+  "manifests": {
+    "SHA256SUMS.txt": {
+      "entries": 87,
+      "files_checked": 87,
+      "ephemeral_skipped": 0,
+      "ok": true,
+      "problems": []
+    },
+    "SHA256SUMS_NEURAL_UPGRADE.txt": {
+      "entries": 70,
+      "files_checked": 70,
+      "ephemeral_skipped": 0,
+      "ok": true,
+      "problems": []
+    },
+    "SHA256SUMS_REPO_INTEGRATION.txt": {
+      "entries": 17,
+      "files_checked": 17,
+      "ephemeral_skipped": 0,
+      "ok": true,
+      "problems": []
+    },
+    "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt": {
+      "entries": 68,
+      "files_checked": 68,
+      "ephemeral_skipped": 0,
+      "ok": true,
+      "problems": []
+    }
+  },
+  "checks": {
+    "vendor_ok": true,
+    "evidence_ok": true,
+    "original_manifest_ok": true,
+    "version_consistency_ok": true,
+    "kit_ids": [
+      "K01_Formula_Neural",
+      "K02_Sentence_Network",
+      "K03_Event_Memory",
+      "K04_Neural_Memory_Discovery",
+      "K05_Neural_Memory",
+      "K06_Question_Circuit",
+      "K07_Neural_Action",
+      "K08_Neural_Connection",
+      "K09_Memory_Growth",
+      "K10_Neural_Variable",
+      "K11_Active_Neural",
+      "K12_Ownership_Neural"
+    ],
+    "py_compile_checked": 13,
+    "js_checked": 26,
+    "yaml_deep_checked": 1,
+    "accounting_ok": true,
+    "empty_files_ok": true
+  },
+  "security": {
+    "findings": 1,
+    "long_lines": 0,
+    "mixed_line_ending_files": 2
+  },
+  "duplicate_content": {
+    "groups": 36,
+    "files": 72
+  },
+  "file_accounting": {
+    "accounted": 177,
+    "unaccounted": 0,
+    "coverage_by_manifest": {
+      "SHA256SUMS.txt": 87,
+      "SHA256SUMS_NEURAL_UPGRADE.txt": 70,
+      "SHA256SUMS_REPO_INTEGRATION.txt": 17,
+      "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt": 68
+    },
+    "unaccounted_files": [],
+    "empty_files": 0
+  },
+  "stored_application_digest": "15515dbdb66d356c843fac9e2493be6c894950439bd589cf855e41713d022527",
+  "file_count": 177,
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "kind": "yml",
+      "bytes": 2422,
+      "sha256": "0c44057b347abafb623e4492972108cc746a503ef62c4994cd86d0457a38c95c",
+      "encoding": "utf-8",
+      "lines": 70,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 164,
+      "checks": [
+        "utf8",
+        "lines",
+        "yaml-unique-key-load"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": ".gitignore",
+      "kind": "gitignore",
+      "bytes": 207,
+      "sha256": "03b4c04ccd4ac1a40a06b1046c677fe391df1b4d2207539d9475b474b9837b0c",
+      "encoding": "utf-8",
+      "lines": 14,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 63,
+      "checks": [
+        "utf8",
+        "lines"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "CHANGELOG.md",
+      "kind": "md",
+      "bytes": 8879,
+      "sha256": "3f012d7097c1f71eeb50807af19656a69fa3e278b489c23ba3c9f2b54333ed74",
+      "encoding": "utf-8",
+      "lines": 181,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 125,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "COPYRIGHT",
+      "kind": "txt",
+      "bytes": 1396,
+      "sha256": "1069f2d179d92b2ce04482b167bd71a562ba13465f9692a61b6f404711b4b380",
+      "encoding": "utf-8",
+      "lines": 28,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 77,
+      "checks": [
+        "utf8",
+        "lines"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "LICENSE",
+      "kind": "txt",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "encoding": "utf-8",
+      "lines": 674,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 78,
+      "checks": [
+        "utf8",
+        "lines"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "NEURAL_UPGRADE.md",
+      "kind": "md",
+      "bytes": 3034,
+      "sha256": "a930cad401b01a849c2a08b45f529a9b48821c53fdec8c00a4361b88a07432d8",
+      "encoding": "utf-8",
+      "lines": 44,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 128,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "NOTICE",
+      "kind": "txt",
+      "bytes": 1243,
+      "sha256": "b3e7eb2b2834c79cd2719f8ce18bcf7751c1287171e76ed339b68249c6038fec",
+      "encoding": "utf-8",
+      "lines": 26,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 84,
+      "checks": [
+        "utf8",
+        "lines"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "README.md",
+      "kind": "md",
+      "bytes": 3063,
+      "sha256": "598572bc64879793f8c466ba133a22567a334efb10a39439fe4b54ff7b966d18",
+      "encoding": "utf-8",
+      "lines": 40,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 7,
+      "zero_width_lines": 0,
+      "max_line_length": 361,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "README_RELEASE.md",
+      "kind": "md",
+      "bytes": 3253,
+      "sha256": "bbd312162de06a4dcac54c85708870053b8f3af436e85203b674b4258d5240ae",
+      "encoding": "utf-8",
+      "lines": 43,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 5,
+      "zero_width_lines": 0,
+      "max_line_length": 328,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "kind": "txt",
+      "bytes": 7662,
+      "sha256": "2ba501564a45ffa02eb28ed7d5e0a4b42fd1ae135af6d0236c6e71370803e092",
+      "encoding": "utf-8",
+      "lines": 87,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 102,
+      "checks": [
+        "utf8",
+        "lines"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "manifest-root"
+      ]
+    },
+    {
+      "path": "SHA256SUMS_NEURAL_UPGRADE.txt",
+      "kind": "txt",
+      "bytes": 9159,
+      "sha256": "5a0635cb6ee0b31c31dba2cb08c14f25c4632b4717d9663858b40b3bc448a0b2",
+      "encoding": "utf-8",
+      "lines": 70,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 143,
+      "checks": [
+        "utf8",
+        "lines"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "manifest-root"
+      ]
+    },
+    {
+      "path": "SHA256SUMS_REPO_INTEGRATION.txt",
+      "kind": "txt",
+      "bytes": 1540,
+      "sha256": "8850fddde2c3cd0d6ddc05155db3256dbcb4861c3eda0d4c26b1b36c0ec157d9",
+      "encoding": "utf-8",
+      "lines": 17,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 108,
+      "checks": [
+        "utf8",
+        "lines"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "manifest-root"
+      ]
+    },
+    {
+      "path": "artifacts_digest.json",
+      "kind": "json",
+      "bytes": 6827,
+      "sha256": "f1a58392048904f215b2fde5d2578540580f7355e6d398192ed6a1c608d0d2fc",
+      "encoding": "utf-8",
+      "lines": 223,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 88,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "build-receipt.json",
+      "kind": "json",
+      "bytes": 2715,
+      "sha256": "2f07841121c064159092af073f6219fe5db57cb16b6a373cc4ce2584591abbd6",
+      "encoding": "utf-8",
+      "lines": 98,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 138,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "component-run.json",
+      "kind": "json",
+      "bytes": 2020,
+      "sha256": "a2cc149f8ad1a3310fd7944ca22b7365f33f435cecc9497e0c7364f7e31b9e4d",
+      "encoding": "utf-8",
+      "lines": 71,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 136,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "config.json",
+      "kind": "json",
+      "bytes": 2347,
+      "sha256": "2799a3beb4d930331ed02f50d5cc02fd4659da88b227e0c2178a80bd73d187fc",
+      "encoding": "utf-8",
+      "lines": 83,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 275,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "contract/boundary.schema.json",
+      "kind": "json",
+      "bytes": 1308,
+      "sha256": "6e7247e5d3815c30ad2d44271f649990db21e42354c9bbf2a987f0950dae0a11",
+      "encoding": "utf-8",
+      "lines": 59,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 182,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "contract/errors.json",
+      "kind": "json",
+      "bytes": 643,
+      "sha256": "ba4f699dcd7f6f3e9624883ee2dd4dbd2e2f9525d110815d3dcca39096088e9b",
+      "encoding": "utf-8",
+      "lines": 18,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 104,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "decisions.md",
+      "kind": "md",
+      "bytes": 1970,
+      "sha256": "8175bc19a929d172705675ad821ab2e6f90d61d12932a5c81f8164806c0640c8",
+      "encoding": "utf-8",
+      "lines": 12,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 261,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/README.md",
+      "kind": "md",
+      "bytes": 3063,
+      "sha256": "598572bc64879793f8c466ba133a22567a334efb10a39439fe4b54ff7b966d18",
+      "encoding": "utf-8",
+      "lines": 40,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 7,
+      "zero_width_lines": 0,
+      "max_line_length": 361,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/b03_core.json",
+      "kind": "json",
+      "bytes": 735,
+      "sha256": "575319fdbe9ad98f6ea0d7ad505451231ea1a17d663536aa15a7cd5b0dd7fb74",
+      "encoding": "utf-8",
+      "lines": 21,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 136,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/component-run.json",
+      "kind": "json",
+      "bytes": 2020,
+      "sha256": "3d4b975e67ca4363c3243b3e3e8c8edfe5d0ab287b9b5c1c1ec018347978016f",
+      "encoding": "utf-8",
+      "lines": 71,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 136,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/config.json",
+      "kind": "json",
+      "bytes": 2347,
+      "sha256": "2799a3beb4d930331ed02f50d5cc02fd4659da88b227e0c2178a80bd73d187fc",
+      "encoding": "utf-8",
+      "lines": 83,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 275,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/decisions.md",
+      "kind": "md",
+      "bytes": 1970,
+      "sha256": "8175bc19a929d172705675ad821ab2e6f90d61d12932a5c81f8164806c0640c8",
+      "encoding": "utf-8",
+      "lines": 12,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 261,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/failure-cards.md",
+      "kind": "md",
+      "bytes": 1496,
+      "sha256": "ed90ae704784c48a2140c0099757d2feeee284fe94fa65008c56637740ff1758",
+      "encoding": "utf-8",
+      "lines": 24,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 4,
+      "zero_width_lines": 0,
+      "max_line_length": 153,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/ff_triage.md",
+      "kind": "md",
+      "bytes": 2720,
+      "sha256": "11bb2305a7af1ac8eeaa106dfe1636e2aca6a152743e758c432c876f828fe529",
+      "encoding": "utf-8",
+      "lines": 41,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 218,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/handoff.md",
+      "kind": "md",
+      "bytes": 1347,
+      "sha256": "b380f04a726a90560e8544518d496b5ce6b755c601d3093104af199f144040eb",
+      "encoding": "utf-8",
+      "lines": 18,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 4,
+      "zero_width_lines": 0,
+      "max_line_length": 317,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/hardening.md",
+      "kind": "md",
+      "bytes": 1593,
+      "sha256": "57f3cad53e74fdb2144e43dc9c27e40976b6066c9513c0418058ce5c3dab4d7c",
+      "encoding": "utf-8",
+      "lines": 15,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 188,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/limitations.md",
+      "kind": "md",
+      "bytes": 1774,
+      "sha256": "43356c41a23cfdb0a2241f0953ad013e3651148e2bfb11f02dc964f2b454fe6d",
+      "encoding": "utf-8",
+      "lines": 21,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 204,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/mechanism-design.md",
+      "kind": "md",
+      "bytes": 1921,
+      "sha256": "f4b092592960f0b20a805f961308b95c87586e0c3c0c7e08f653a5abd6e31eee",
+      "encoding": "utf-8",
+      "lines": 34,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 2,
+      "zero_width_lines": 0,
+      "max_line_length": 298,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/next-iteration-plan.md",
+      "kind": "md",
+      "bytes": 1462,
+      "sha256": "c58321fa24ab52aa8c9b3398b81781b36f508f698c288764b605bf0697b5009f",
+      "encoding": "utf-8",
+      "lines": 15,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 2,
+      "zero_width_lines": 0,
+      "max_line_length": 240,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/phase_0.json",
+      "kind": "json",
+      "bytes": 2978,
+      "sha256": "5ffbd63a8dc9175fe2c0919c4a194d095e783b384b1f77dbd3d17894b4846ab4",
+      "encoding": "utf-8",
+      "lines": 61,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 443,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/phase_0_report.md",
+      "kind": "md",
+      "bytes": 2022,
+      "sha256": "7692934d44255abdebb609a986e54d85943b1abd72beac7d9b1866d2ba129666",
+      "encoding": "utf-8",
+      "lines": 42,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 433,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/phase_1.json",
+      "kind": "json",
+      "bytes": 2708,
+      "sha256": "79e2008dc5e0acb6d742fdcd156a9b5d71cfaa771b73fcf841ed4c2fa8b78b3a",
+      "encoding": "utf-8",
+      "lines": 55,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 295,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/phase_1_report.md",
+      "kind": "md",
+      "bytes": 1946,
+      "sha256": "fb81880ffd91ab8a9c0addb38496406b99f39bc20d7615f5b60dc7b2854989c2",
+      "encoding": "utf-8",
+      "lines": 42,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 285,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/phase_2.json",
+      "kind": "json",
+      "bytes": 2882,
+      "sha256": "c81277ed59bf85dfe5c14038c3db5cb2d2c8a55b316e101780ac1cdd00c3876a",
+      "encoding": "utf-8",
+      "lines": 55,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 443,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/phase_2_report.md",
+      "kind": "md",
+      "bytes": 2024,
+      "sha256": "624e2aad110425f5dd0523ff0a1b2568f1c17bec116fcda8565e1c7997c47dae",
+      "encoding": "utf-8",
+      "lines": 42,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 433,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/phase_3.json",
+      "kind": "json",
+      "bytes": 2657,
+      "sha256": "61be854bd964410e2e18ab4c342f5d9a1eaf477a280ab1f49a6215542cbbf1ef",
+      "encoding": "utf-8",
+      "lines": 55,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 2,
+      "zero_width_lines": 0,
+      "max_line_length": 295,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/phase_3_report.md",
+      "kind": "md",
+      "bytes": 1891,
+      "sha256": "ee2eeda354bd390de5d27fc1cb0c0a44f7a0d0fe454f102780e2f7394060c443",
+      "encoding": "utf-8",
+      "lines": 42,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 2,
+      "zero_width_lines": 0,
+      "max_line_length": 285,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/phase_4.json",
+      "kind": "json",
+      "bytes": 2760,
+      "sha256": "fd8c91256f2ed706f8385991992180fcde1beebe34a39e5bdd7752b1700e3a5b",
+      "encoding": "utf-8",
+      "lines": 55,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 443,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/phase_4_report.md",
+      "kind": "md",
+      "bytes": 1980,
+      "sha256": "88488b455861dcd3b1bc1b811c9c377db6818f20b3f56bd77c9c616732321bb7",
+      "encoding": "utf-8",
+      "lines": 42,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 433,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/phase_5.json",
+      "kind": "json",
+      "bytes": 2368,
+      "sha256": "c0d36530136f7d692b4114e65fb68fc05793d8cba7dc423d2334a3b6d532d996",
+      "encoding": "utf-8",
+      "lines": 57,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 186,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/phase_5_report.md",
+      "kind": "md",
+      "bytes": 1729,
+      "sha256": "9bcf99055a9a42bf9f1c062406a8e34e221d6462ef2b05dc4e820de5c159cce1",
+      "encoding": "utf-8",
+      "lines": 42,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 216,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/replay.json",
+      "kind": "json",
+      "bytes": 817,
+      "sha256": "9e3d2f3168eaeadf617d1153dd3d2fa817fad6f624f1ceb671a64175962fb177",
+      "encoding": "utf-8",
+      "lines": 30,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 113,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/replay_baseline.json",
+      "kind": "json",
+      "bytes": 4151,
+      "sha256": "5bf7e7600f28d4b93e61277780bf29ee0ae6dfa89102d4acd26c1df3fced0f58",
+      "encoding": "utf-8",
+      "lines": 85,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 205,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/report.json",
+      "kind": "json",
+      "bytes": 5148,
+      "sha256": "f1757520f61704e964ba8f793ea6bf3645ecb8a2829148110263a1eb62dbe738",
+      "encoding": "utf-8",
+      "lines": 188,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 318,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/results.md",
+      "kind": "md",
+      "bytes": 4664,
+      "sha256": "1a4949b8be6a163aa74a1fed0eb0e9f690531525e774d4ab349b0f079d324a83",
+      "encoding": "utf-8",
+      "lines": 45,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 5,
+      "zero_width_lines": 0,
+      "max_line_length": 506,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/resume.md",
+      "kind": "md",
+      "bytes": 807,
+      "sha256": "a81ac3b9e5bad98ae9d035efc5d7a90639c9a8575f3bd75e3c5cfe6006ba62b5",
+      "encoding": "utf-8",
+      "lines": 17,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 2,
+      "zero_width_lines": 0,
+      "max_line_length": 192,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/rollback-register.md",
+      "kind": "md",
+      "bytes": 868,
+      "sha256": "a7aafcf355d7189945fecc4c9570b138f73687df584025ec275c7913ac71bf51",
+      "encoding": "utf-8",
+      "lines": 9,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 255,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/spec-scope.md",
+      "kind": "md",
+      "bytes": 3830,
+      "sha256": "e053e51f38155847b7ef0f3aa20fc455fdec8c85154396ab7a34de4f27d44ac3",
+      "encoding": "utf-8",
+      "lines": 43,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 5,
+      "zero_width_lines": 0,
+      "max_line_length": 280,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/task-evidence.md",
+      "kind": "md",
+      "bytes": 19976,
+      "sha256": "24e9b6da6f6a45d5f06752573004c31e5330afafd3b8ce5812172507899c11f2",
+      "encoding": "utf-8",
+      "lines": 120,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 39,
+      "zero_width_lines": 0,
+      "max_line_length": 287,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "dossier/threat-model.md",
+      "kind": "md",
+      "bytes": 1960,
+      "sha256": "e27915b257a689abdcd10baefd4e3aafb25ac2167d14126a60ab7868cb803e1d",
+      "encoding": "utf-8",
+      "lines": 14,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 264,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "failure-cards.md",
+      "kind": "md",
+      "bytes": 1496,
+      "sha256": "ed90ae704784c48a2140c0099757d2feeee284fe94fa65008c56637740ff1758",
+      "encoding": "utf-8",
+      "lines": 24,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 4,
+      "zero_width_lines": 0,
+      "max_line_length": 153,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "ff_triage.md",
+      "kind": "md",
+      "bytes": 2720,
+      "sha256": "11bb2305a7af1ac8eeaa106dfe1636e2aca6a152743e758c432c876f828fe529",
+      "encoding": "utf-8",
+      "lines": 41,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 218,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "fixtures/expected.jsonl",
+      "kind": "jsonl",
+      "bytes": 6448,
+      "sha256": "8a37caad4e95905404ff6cdfcd449c9e2cfe7177da1f82834ad5569782dac1b9",
+      "encoding": "utf-8",
+      "lines": 20,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 322,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-jsonl"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "handoff.md",
+      "kind": "md",
+      "bytes": 1347,
+      "sha256": "b380f04a726a90560e8544518d496b5ce6b755c601d3093104af199f144040eb",
+      "encoding": "utf-8",
+      "lines": 18,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 4,
+      "zero_width_lines": 0,
+      "max_line_length": 317,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "hardening.md",
+      "kind": "md",
+      "bytes": 1593,
+      "sha256": "57f3cad53e74fdb2144e43dc9c27e40976b6066c9513c0418058ce5c3dab4d7c",
+      "encoding": "utf-8",
+      "lines": 15,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 188,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "limitations.md",
+      "kind": "md",
+      "bytes": 1774,
+      "sha256": "43356c41a23cfdb0a2241f0953ad013e3651148e2bfb11f02dc964f2b454fe6d",
+      "encoding": "utf-8",
+      "lines": 21,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 204,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "logs/preflight.log",
+      "kind": "log",
+      "bytes": 1025,
+      "sha256": "62ad1e00ed62e48c4b2e74a66d6093d17576a4f7c5ca188348a1840b73cf7d5a",
+      "encoding": "utf-8",
+      "lines": 8,
+      "line_endings": "crlf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 310,
+      "checks": [
+        "utf8",
+        "lines"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "logs/pytest.log",
+      "kind": "log",
+      "bytes": 302,
+      "sha256": "68d4b2152f901efc2cf047f7f903bea573d6afa6045fe6bcf75a83a8d0b68576",
+      "encoding": "utf-8",
+      "lines": 3,
+      "line_endings": "crlf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 199,
+      "checks": [
+        "utf8",
+        "lines"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "logs/replay.log",
+      "kind": "log",
+      "bytes": 1703,
+      "sha256": "a82fc1d73a4d8b872e145ba44317f3b4905b8adf473a71804047cb62ffb7c527",
+      "encoding": "utf-8",
+      "lines": 10,
+      "line_endings": "mixed",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 269,
+      "checks": [
+        "utf8",
+        "lines"
+      ],
+      "status": "warning",
+      "issue_count": 0,
+      "warning_count": 1,
+      "detail": "mixed line endings (CRLF/LF/CR)",
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "logs/reports.log",
+      "kind": "log",
+      "bytes": 791,
+      "sha256": "701ab99d351a165d61725f9920b92a0a255acdbc0f1d04d613a855d03b0712dc",
+      "encoding": "utf-8",
+      "lines": 7,
+      "line_endings": "mixed",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 199,
+      "checks": [
+        "utf8",
+        "lines"
+      ],
+      "status": "warning",
+      "issue_count": 0,
+      "warning_count": 1,
+      "detail": "mixed line endings (CRLF/LF/CR)",
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "logs/run.log",
+      "kind": "log",
+      "bytes": 809,
+      "sha256": "e7f57853fcdcadab06cecfa3c8472a5c7431a7b94b7f2d89bddac1472f7fc7b9",
+      "encoding": "utf-8",
+      "lines": 5,
+      "line_endings": "crlf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 260,
+      "checks": [
+        "utf8",
+        "lines"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "mechanism-design.md",
+      "kind": "md",
+      "bytes": 1921,
+      "sha256": "f4b092592960f0b20a805f961308b95c87586e0c3c0c7e08f653a5abd6e31eee",
+      "encoding": "utf-8",
+      "lines": 34,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 2,
+      "zero_width_lines": 0,
+      "max_line_length": 298,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "neural_research_kits/INTEGRATION_MATRIX.md",
+      "kind": "md",
+      "bytes": 5233,
+      "sha256": "c517a98246c85654c64ffe2f0c06d2773e45b13f42ddfc0c64b91710b554e003",
+      "encoding": "utf-8",
+      "lines": 31,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 344,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "neural_research_kits/PROVENANCE.md",
+      "kind": "md",
+      "bytes": 9740,
+      "sha256": "d74a2bcb7c6c0636b5059dd33310fdac140eefa8b302765ff7adbeb8d0139c2b",
+      "encoding": "utf-8",
+      "lines": 152,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 172,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "neural_research_kits/README.md",
+      "kind": "md",
+      "bytes": 7101,
+      "sha256": "84b18d3fc147829c0c105e723e625d5190b0cee8753149d4935e37808ac42319",
+      "encoding": "utf-8",
+      "lines": 145,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 2,
+      "zero_width_lines": 0,
+      "max_line_length": 147,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "neural_research_kits/__init__.py",
+      "kind": "py",
+      "bytes": 1782,
+      "sha256": "91963a62ce8448a8cea3cd82cd917161b972d2269d0cfb077c6de056165a7c60",
+      "encoding": "utf-8",
+      "lines": 58,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 85,
+      "checks": [
+        "utf8",
+        "lines",
+        "python-ast",
+        "python-compile",
+        "ast-security"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "neural_research_kits/__main__.py",
+      "kind": "py",
+      "bytes": 5657,
+      "sha256": "c2b0c64571d1b3ad2929314f69a954de2ba7bdab5ea492f639dbeb9a198329bc",
+      "encoding": "utf-8",
+      "lines": 140,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 109,
+      "checks": [
+        "utf8",
+        "lines",
+        "python-ast",
+        "python-compile",
+        "ast-security"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "neural_research_kits/affine.py",
+      "kind": "py",
+      "bytes": 11705,
+      "sha256": "867371cfd9a32dfe6261d98071ea44ca08a93e0f6853a00d6356d16d0d0f25c8",
+      "encoding": "utf-8",
+      "lines": 329,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 98,
+      "checks": [
+        "utf8",
+        "lines",
+        "python-ast",
+        "python-compile",
+        "ast-security"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "neural_research_kits/audit.py",
+      "kind": "py",
+      "bytes": 40466,
+      "sha256": "99c2bcd4fe772676329e6acb38e2ad028f308176b968cae688c8e78f05285f33",
+      "encoding": "utf-8",
+      "lines": 842,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 318,
+      "checks": [
+        "utf8",
+        "lines",
+        "python-ast",
+        "python-compile",
+        "ast-security"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "neural_research_kits/bindings.py",
+      "kind": "py",
+      "bytes": 7527,
+      "sha256": "a0e3470a6bc3d067eded62cf0d044416e0bc52518c3058bec598f3a4db4aefd5",
+      "encoding": "utf-8",
+      "lines": 176,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 116,
+      "checks": [
+        "utf8",
+        "lines",
+        "python-ast",
+        "python-compile",
+        "ast-security"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "neural_research_kits/runner.py",
+      "kind": "py",
+      "bytes": 20341,
+      "sha256": "5ee8fbfcc56c6d6dd359bebc5de7987b24f03a16560770d0feece4c92aea5d2a",
+      "encoding": "utf-8",
+      "lines": 466,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 105,
+      "checks": [
+        "utf8",
+        "lines",
+        "python-ast",
+        "python-compile",
+        "ast-security"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "next-iteration-plan.md",
+      "kind": "md",
+      "bytes": 1462,
+      "sha256": "c58321fa24ab52aa8c9b3398b81781b36f508f698c288764b605bf0697b5009f",
+      "encoding": "utf-8",
+      "lines": 15,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 2,
+      "zero_width_lines": 0,
+      "max_line_length": 240,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "preflight/report.json",
+      "kind": "json",
+      "bytes": 5148,
+      "sha256": "f1757520f61704e964ba8f793ea6bf3645ecb8a2829148110263a1eb62dbe738",
+      "encoding": "utf-8",
+      "lines": 188,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 318,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "qualification/b03_core.json",
+      "kind": "json",
+      "bytes": 735,
+      "sha256": "575319fdbe9ad98f6ea0d7ad505451231ea1a17d663536aa15a7cd5b0dd7fb74",
+      "encoding": "utf-8",
+      "lines": 21,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 136,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "registry/anchors.json",
+      "kind": "json",
+      "bytes": 32509,
+      "sha256": "21cd8dc5087d300830848e3e2d09ff90438d7dac69f76e4414f19f1f123c8966",
+      "encoding": "utf-8",
+      "lines": 1077,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 72,
+      "zero_width_lines": 0,
+      "max_line_length": 137,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "registry/source-register.md",
+      "kind": "md",
+      "bytes": 7032,
+      "sha256": "75b62296578d0f590bccc0e1e5ebc4f13cbc928ab83f8cd45f9166ede806ac5a",
+      "encoding": "utf-8",
+      "lines": 44,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 272,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "registry/sources.jsonl",
+      "kind": "jsonl",
+      "bytes": 12536,
+      "sha256": "0d0f67ad456d75c3bd02fdea88bec3207b39ea3540459ca5486379a0b78048ef",
+      "encoding": "utf-8",
+      "lines": 31,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 550,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-jsonl"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "results.md",
+      "kind": "md",
+      "bytes": 4664,
+      "sha256": "1a4949b8be6a163aa74a1fed0eb0e9f690531525e774d4ab349b0f079d324a83",
+      "encoding": "utf-8",
+      "lines": 45,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 5,
+      "zero_width_lines": 0,
+      "max_line_length": 506,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "resume.md",
+      "kind": "md",
+      "bytes": 807,
+      "sha256": "a81ac3b9e5bad98ae9d035efc5d7a90639c9a8575f3bd75e3c5cfe6006ba62b5",
+      "encoding": "utf-8",
+      "lines": 17,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 2,
+      "zero_width_lines": 0,
+      "max_line_length": 192,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "rollback-register.md",
+      "kind": "md",
+      "bytes": 868,
+      "sha256": "a7aafcf355d7189945fecc4c9570b138f73687df584025ec275c7913ac71bf51",
+      "encoding": "utf-8",
+      "lines": 9,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 255,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "spec-scope.md",
+      "kind": "md",
+      "bytes": 3830,
+      "sha256": "e053e51f38155847b7ef0f3aa20fc455fdec8c85154396ab7a34de4f27d44ac3",
+      "encoding": "utf-8",
+      "lines": 43,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 5,
+      "zero_width_lines": 0,
+      "max_line_length": 280,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "src/preflight_b03.py",
+      "kind": "py",
+      "bytes": 385,
+      "sha256": "d6dd64452faa889c77048d832201a4877f1af53e97609d0c89a7a1f2c9977ccc",
+      "encoding": "utf-8",
+      "lines": 10,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 91,
+      "checks": [
+        "utf8",
+        "lines",
+        "python-ast",
+        "python-compile",
+        "ast-security"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "src/replay_b03.py",
+      "kind": "py",
+      "bytes": 557,
+      "sha256": "0a362290245d5bc9d77d20fe4f91f5fe0446ffbb69137c84d36cf79d9afbd3f1",
+      "encoding": "utf-8",
+      "lines": 13,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 91,
+      "checks": [
+        "utf8",
+        "lines",
+        "python-ast",
+        "python-compile",
+        "ast-security"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "src/run_b03.py",
+      "kind": "py",
+      "bytes": 399,
+      "sha256": "52ba3dff0908fc75b53a66d605a8f8bb0a33f2d9dda01c567c5bdf26007d12ab",
+      "encoding": "utf-8",
+      "lines": 10,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 102,
+      "checks": [
+        "utf8",
+        "lines",
+        "python-ast",
+        "python-compile",
+        "ast-security"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "src/write_reports_b03.py",
+      "kind": "py",
+      "bytes": 380,
+      "sha256": "517bd0955cabb094355acc90e5af6bf094b56f9bee7d725ca4f5aeffe4605414",
+      "encoding": "utf-8",
+      "lines": 10,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 90,
+      "checks": [
+        "utf8",
+        "lines",
+        "python-ast",
+        "python-compile",
+        "ast-security"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "task-evidence.md",
+      "kind": "md",
+      "bytes": 19976,
+      "sha256": "24e9b6da6f6a45d5f06752573004c31e5330afafd3b8ce5812172507899c11f2",
+      "encoding": "utf-8",
+      "lines": 120,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 39,
+      "zero_width_lines": 0,
+      "max_line_length": 287,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "tests/test_b03.py",
+      "kind": "py",
+      "bytes": 5232,
+      "sha256": "66b486c952575c1a19336d01ae13820c174062d10ec7c66635b09aec79e4ade6",
+      "encoding": "utf-8",
+      "lines": 130,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 149,
+      "checks": [
+        "utf8",
+        "lines",
+        "python-ast",
+        "python-compile",
+        "ast-security"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "tests/test_neural_kits.py",
+      "kind": "py",
+      "bytes": 19954,
+      "sha256": "2e9f515fa03bfeea07b097cc4f2e7a7965c6b461470bf8884fcf28283a352a05",
+      "encoding": "utf-8",
+      "lines": 502,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 106,
+      "checks": [
+        "utf8",
+        "lines",
+        "python-ast",
+        "python-compile",
+        "ast-security"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_REPO_INTEGRATION.txt"
+      ]
+    },
+    {
+      "path": "threat-model.md",
+      "kind": "md",
+      "bytes": 1960,
+      "sha256": "e27915b257a689abdcd10baefd4e3aafb25ac2167d14126a60ab7868cb803e1d",
+      "encoding": "utf-8",
+      "lines": 14,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 264,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/ABILITY_REPORT.md",
+      "kind": "md",
+      "bytes": 6290,
+      "sha256": "51d654c0552a474b041f6a80a742bb3524fde4cc49298d3809beb6d175810c00",
+      "encoding": "utf-8",
+      "lines": 60,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 322,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/PERFORMANCE_REPORT.md",
+      "kind": "md",
+      "bytes": 1225,
+      "sha256": "6e535eaf1669fba4a40b54d98afee3f5048b54ed0d80a2af3a0274517a1e5739",
+      "encoding": "utf-8",
+      "lines": 21,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 97,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/README.md",
+      "kind": "md",
+      "bytes": 3001,
+      "sha256": "83ab55b3ba9d8f6bc7bbd1ec0843fac9b2becde5dffb7a583641b7787ba370c3",
+      "encoding": "utf-8",
+      "lines": 57,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 94,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt",
+      "kind": "txt",
+      "bytes": 6916,
+      "sha256": "9c8b9b9fdb461475ad89c243e2b7ee408553c0cd0faa24faf83d666e59a41fdb",
+      "encoding": "utf-8",
+      "lines": 68,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 113,
+      "checks": [
+        "utf8",
+        "lines"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/apply_kits.js",
+      "kind": "js",
+      "bytes": 22693,
+      "sha256": "ff64da4aaaa4dbb44a6e0ca97c85b63fe70e5759991d39a58069e5ed0afe4817",
+      "encoding": "utf-8",
+      "lines": 605,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 114,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/apply_kits.py",
+      "kind": "py",
+      "bytes": 27996,
+      "sha256": "3449fcfa49fda5973d87da2930275852a48cc5be75622eb47ea5dea618a91428",
+      "encoding": "utf-8",
+      "lines": 616,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 198,
+      "checks": [
+        "utf8",
+        "lines",
+        "python-ast",
+        "python-compile",
+        "ast-security"
+      ],
+      "status": "warning",
+      "issue_count": 0,
+      "warning_count": 1,
+      "detail": "line 176: use of exec()",
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/kit_application.json",
+      "kind": "json",
+      "bytes": 12233,
+      "sha256": "1e38bf92aed3fa4faeb8121fff21ad10ef81aee706b720cbfa6833cec673cfed",
+      "encoding": "utf-8",
+      "lines": 527,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 100,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/performance_report.json",
+      "kind": "json",
+      "bytes": 1203,
+      "sha256": "0bd835d3888ebf00c3d599ec58dc18595904b18c1198c1588a70e3222c450f16",
+      "encoding": "utf-8",
+      "lines": 42,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 95,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/upgrade_results.json",
+      "kind": "json",
+      "bytes": 11923,
+      "sha256": "ccbb68512637c1c47b45464f32c7043afe4a95e64bb827377c7eea7172aca07d",
+      "encoding": "utf-8",
+      "lines": 512,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 114,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K01_Formula_Neural/README.md",
+      "kind": "md",
+      "bytes": 4184,
+      "sha256": "a2a94305a87620d59bf2671728af88b08c31fd07b818100f896d54c691d361eb",
+      "encoding": "utf-8",
+      "lines": 46,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 583,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K01_Formula_Neural/network.js",
+      "kind": "js",
+      "bytes": 12495,
+      "sha256": "7ba5d9120d5df516d82913daaef0bc467e89160d2f8a58c8252526331b033b97",
+      "encoding": "utf-8",
+      "lines": 279,
+      "line_endings": "crlf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 7,
+      "zero_width_lines": 0,
+      "max_line_length": 197,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K02_Sentence_Network/README.md",
+      "kind": "md",
+      "bytes": 3878,
+      "sha256": "9893dad4b80a8752efd581a04ac7a1b3903d639fc76169821680183babc80395",
+      "encoding": "utf-8",
+      "lines": 45,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 2,
+      "zero_width_lines": 0,
+      "max_line_length": 435,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K02_Sentence_Network/fabric.js",
+      "kind": "js",
+      "bytes": 10672,
+      "sha256": "f4571ddc79fa6507a6ab65946872573568583b0dce2a0e35e87d1ebad97fbd10",
+      "encoding": "utf-8",
+      "lines": 207,
+      "line_endings": "crlf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 240,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K03_Event_Memory/README.md",
+      "kind": "md",
+      "bytes": 6604,
+      "sha256": "1df988af1ea0d3d772d631ceef511588a539fe506d731a0f89988afd6e60941e",
+      "encoding": "utf-8",
+      "lines": 74,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 7,
+      "zero_width_lines": 0,
+      "max_line_length": 584,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K03_Event_Memory/circuits.json",
+      "kind": "json",
+      "bytes": 27051,
+      "sha256": "d32fd7ecb505295ca83e92e321f95325daa1c27aa81dd5b7b2ba0344b5fc50d8",
+      "encoding": "utf-8",
+      "lines": 1976,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 25,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K03_Event_Memory/events.js",
+      "kind": "js",
+      "bytes": 7174,
+      "sha256": "878cc77e429cf37d877c465f3f468612e1ca410870a0a18fe6174117d14b7b22",
+      "encoding": "utf-8",
+      "lines": 150,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 136,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K03_Event_Memory/world.js",
+      "kind": "js",
+      "bytes": 2324,
+      "sha256": "fb60f99ef3f37f77e8550629b1486544573bf3bacfba94fef753533b0b555646",
+      "encoding": "utf-8",
+      "lines": 47,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 140,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K04_Neural_Memory_Discovery/README.md",
+      "kind": "md",
+      "bytes": 5039,
+      "sha256": "fdfb1eab305130a5b402c2534e1d7dd72d939400e15e311138e19a793b60f995",
+      "encoding": "utf-8",
+      "lines": 53,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 515,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K04_Neural_Memory_Discovery/answers.js",
+      "kind": "js",
+      "bytes": 915,
+      "sha256": "879b51eacc3883042b38c29120125de781a1444e32019efd952231e792b1b093",
+      "encoding": "utf-8",
+      "lines": 24,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 102,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K04_Neural_Memory_Discovery/compile.js",
+      "kind": "js",
+      "bytes": 5426,
+      "sha256": "c409bae5fd934373a7ec5ff6d6ed00fe401f2747d86af3c22cd87dae19f0a189",
+      "encoding": "utf-8",
+      "lines": 130,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 109,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K04_Neural_Memory_Discovery/graphs.json",
+      "kind": "json",
+      "bytes": 231392,
+      "sha256": "32f295aab0e8998ecf419eae37ff0cf214b31259fc6d67ea8355fc2801b778ab",
+      "encoding": "utf-8",
+      "lines": 16838,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 25,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K04_Neural_Memory_Discovery/learn.js",
+      "kind": "js",
+      "bytes": 3425,
+      "sha256": "c1b27991060746780bde7b081462a422f2a5303ef3965ad64990a866817c3b4c",
+      "encoding": "utf-8",
+      "lines": 89,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 91,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K05_Neural_Memory/README.md",
+      "kind": "md",
+      "bytes": 5889,
+      "sha256": "417d9f958016568641adf6c0312ec2ec2357063def3808b660e66b2410feb1ff",
+      "encoding": "utf-8",
+      "lines": 56,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 674,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K05_Neural_Memory/network.js",
+      "kind": "js",
+      "bytes": 11873,
+      "sha256": "4cd3b92b2ccb2978c38d6043a3625d6c727aa6ced712820f1a4153dac672a2a5",
+      "encoding": "utf-8",
+      "lines": 271,
+      "line_endings": "crlf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 169,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K05_Neural_Memory/results.json",
+      "kind": "json",
+      "bytes": 5717,
+      "sha256": "ce87fb5cd17a0b6fe389cf336b4e14ad639784019c953e9f1086888827131261",
+      "encoding": "utf-8",
+      "lines": 334,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 37,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K06_Question_Circuit/README.md",
+      "kind": "md",
+      "bytes": 5918,
+      "sha256": "659a76cba5dd66eea9cf9cc9e1f1d7fba3e5665f641dd499d57c8d1bea27ba1e",
+      "encoding": "utf-8",
+      "lines": 58,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 4,
+      "zero_width_lines": 0,
+      "max_line_length": 464,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K06_Question_Circuit/compile.js",
+      "kind": "js",
+      "bytes": 5426,
+      "sha256": "c409bae5fd934373a7ec5ff6d6ed00fe401f2747d86af3c22cd87dae19f0a189",
+      "encoding": "utf-8",
+      "lines": 130,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 109,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K06_Question_Circuit/model.json",
+      "kind": "json",
+      "bytes": 83782,
+      "sha256": "4c9f33c83bd7dcad097bfe9f8119bef100781fd7022626b07c30bbcd375eeed6",
+      "encoding": "utf-8",
+      "lines": 6734,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 25,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K06_Question_Circuit/network.js",
+      "kind": "js",
+      "bytes": 2371,
+      "sha256": "66291c060eaaf3328e2ad5ee77f9b5f4f635122cf2a283881afe38b3bdbe32fc",
+      "encoding": "utf-8",
+      "lines": 45,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 101,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K06_Question_Circuit/reader.js",
+      "kind": "js",
+      "bytes": 5015,
+      "sha256": "10189c621f6952544e0ca4214c60dba4deae80102c53ac9635c32cff5734c6b0",
+      "encoding": "utf-8",
+      "lines": 104,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 191,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K06_Question_Circuit/scenes.json",
+      "kind": "json",
+      "bytes": 1411,
+      "sha256": "0298e454494e6fc7ffa460fddb663d92dd2b8b9cd761763636f2145b6f235424",
+      "encoding": "utf-8",
+      "lines": 114,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 13,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K06_Question_Circuit/test-questions.json",
+      "kind": "json",
+      "bytes": 40889,
+      "sha256": "8bd8f9ee3aba84f928ce0d09034a6df4797470b074a954f15a824662505b0111",
+      "encoding": "utf-8",
+      "lines": 2972,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 73,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K07_Neural_Action/README.md",
+      "kind": "md",
+      "bytes": 5687,
+      "sha256": "7836fb9b3c5cfb1fc2fc851c1b93f976fcee08286d42518071b2dd0e030281a1",
+      "encoding": "utf-8",
+      "lines": 50,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 5,
+      "zero_width_lines": 0,
+      "max_line_length": 431,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K07_Neural_Action/action-model.json",
+      "kind": "json",
+      "bytes": 8095,
+      "sha256": "e9812082ac21faa26a75137934154e9477e70750dfb3a13452689bc234d6a849",
+      "encoding": "utf-8",
+      "lines": 857,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 25,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K07_Neural_Action/actions.js",
+      "kind": "js",
+      "bytes": 5913,
+      "sha256": "d11696688e09c76976ca0816e68bf3db0df63f9da7b6558b5f6e4aec700d8fab",
+      "encoding": "utf-8",
+      "lines": 124,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 185,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K07_Neural_Action/examples.json",
+      "kind": "json",
+      "bytes": 3908,
+      "sha256": "50179dbd8f2c3ea8fee11fe8266aca25f588005aeff5434aab3ee19e794424f9",
+      "encoding": "utf-8",
+      "lines": 326,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 44,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K07_Neural_Action/teacher.js",
+      "kind": "js",
+      "bytes": 2388,
+      "sha256": "62ab7293901db710b782793bd4f98aa22d1f496d92bb12bf4943c895951f684f",
+      "encoding": "utf-8",
+      "lines": 54,
+      "line_endings": "crlf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 127,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K08_Neural_Connection/README.md",
+      "kind": "md",
+      "bytes": 6173,
+      "sha256": "6d3d95a6844293fb6ee1d5e0833e47d6e313553ed5b19a3e43e08c786cca8d81",
+      "encoding": "utf-8",
+      "lines": 49,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 3,
+      "zero_width_lines": 0,
+      "max_line_length": 465,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K08_Neural_Connection/discover.js",
+      "kind": "js",
+      "bytes": 5043,
+      "sha256": "31706d5747c827ac593ac9b4f5f7a2213a09b39b6f6c934c0402d505cfe585b3",
+      "encoding": "utf-8",
+      "lines": 116,
+      "line_endings": "crlf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 115,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K08_Neural_Connection/graph.js",
+      "kind": "js",
+      "bytes": 2922,
+      "sha256": "2ce5525cdfa47775e2f20d1cc95babea6cf04cdf96e56246b5d5f79fed90ba7a",
+      "encoding": "utf-8",
+      "lines": 63,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 165,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K08_Neural_Connection/model.json",
+      "kind": "json",
+      "bytes": 5352,
+      "sha256": "524ca681b1db3943a0374d75aa698063d2a504ea4d556ce7da9788d7e57e0891",
+      "encoding": "utf-8",
+      "lines": 463,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 30,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K08_Neural_Connection/scenes.js",
+      "kind": "js",
+      "bytes": 1476,
+      "sha256": "613d8bd7063c50f12ab4d5af51143a1dc0dbbcceeee74fe54365dc82ebc8eb40",
+      "encoding": "utf-8",
+      "lines": 26,
+      "line_endings": "crlf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 128,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K09_Memory_Growth/README.md",
+      "kind": "md",
+      "bytes": 5369,
+      "sha256": "9c2188a0a505f7f4532407e06a646b8f7346c88816a4fe80d98fd2cc83d5afe0",
+      "encoding": "utf-8",
+      "lines": 92,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 2,
+      "zero_width_lines": 0,
+      "max_line_length": 408,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K09_Memory_Growth/discover.js",
+      "kind": "js",
+      "bytes": 5043,
+      "sha256": "31706d5747c827ac593ac9b4f5f7a2213a09b39b6f6c934c0402d505cfe585b3",
+      "encoding": "utf-8",
+      "lines": 116,
+      "line_endings": "crlf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 115,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K09_Memory_Growth/graph.js",
+      "kind": "js",
+      "bytes": 2922,
+      "sha256": "2ce5525cdfa47775e2f20d1cc95babea6cf04cdf96e56246b5d5f79fed90ba7a",
+      "encoding": "utf-8",
+      "lines": 63,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 165,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K09_Memory_Growth/model.json",
+      "kind": "json",
+      "bytes": 9490,
+      "sha256": "cdbdb8d888011fd6ee306da8be9ffc197994ce1c3ade7bbaeae6ed17de146ef1",
+      "encoding": "utf-8",
+      "lines": 815,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 52,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K09_Memory_Growth/recurrent.js",
+      "kind": "js",
+      "bytes": 5040,
+      "sha256": "a1a24a1f297e78eb85ce99d87a7ee01cef20e75f7e226bd3f6f72e029488929c",
+      "encoding": "utf-8",
+      "lines": 104,
+      "line_endings": "crlf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 124,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K09_Memory_Growth/share.js",
+      "kind": "js",
+      "bytes": 2397,
+      "sha256": "002557e782912e9e844a7c32765c1e20f1345dedc2ef1f82e53d2521bcbda657",
+      "encoding": "utf-8",
+      "lines": 60,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 112,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K09_Memory_Growth/shared.json",
+      "kind": "json",
+      "bytes": 5889,
+      "sha256": "17d202a658d482422b0c5ea93941f3bf5548bbed527ac3c09ce9cadcf50db680",
+      "encoding": "utf-8",
+      "lines": 590,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 23,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K10_Neural_Variable/README.md",
+      "kind": "md",
+      "bytes": 6162,
+      "sha256": "b2854d02204a27444f22944f146f3fc942bed20b947a6981a52f9dc9802bfadf",
+      "encoding": "utf-8",
+      "lines": 92,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 2,
+      "zero_width_lines": 0,
+      "max_line_length": 586,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K10_Neural_Variable/clear.json",
+      "kind": "json",
+      "bytes": 11214,
+      "sha256": "33b337fce57d146f2d1dbe7aae0502c2ee995cf50a2ded773bca7b3247932331",
+      "encoding": "utf-8",
+      "lines": 1136,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 32,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K10_Neural_Variable/moved.json",
+      "kind": "json",
+      "bytes": 8999,
+      "sha256": "4eac70e0efb33e0e9e31a0cad37df6133fc3bf86acb75e7e29646aa9bb0c6f26",
+      "encoding": "utf-8",
+      "lines": 911,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 32,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K10_Neural_Variable/original.json",
+      "kind": "json",
+      "bytes": 8847,
+      "sha256": "63f7f5359f36ebbaba01e1c683abae0ae5b205796aa0bfd2d02952cad857fd6d",
+      "encoding": "utf-8",
+      "lines": 895,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 32,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K10_Neural_Variable/pair.json",
+      "kind": "json",
+      "bytes": 10302,
+      "sha256": "09b271c4eb51f497afdd4cb0f5e9e19bf070da3565cda01104c538eb8992ba2d",
+      "encoding": "utf-8",
+      "lines": 1043,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 32,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K10_Neural_Variable/rare.json",
+      "kind": "json",
+      "bytes": 23497,
+      "sha256": "2dd7b7a490d52ab8c923fc83c8f89266d8103bca9f5f0f425050bb5b4cd40c5a",
+      "encoding": "utf-8",
+      "lines": 2388,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 32,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K10_Neural_Variable/runtime.js",
+      "kind": "js",
+      "bytes": 1626,
+      "sha256": "4b738918fb87424b043a410f08cc6b16f6ffd77a5c4e75e6dd9f96e57f2a58e3",
+      "encoding": "utf-8",
+      "lines": 33,
+      "line_endings": "crlf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 131,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K10_Neural_Variable/xor.json",
+      "kind": "json",
+      "bytes": 11432,
+      "sha256": "17024f7d4e0d5fa28427edb18e3e5c8a066043734d1eb0b41107c1f96341c4be",
+      "encoding": "utf-8",
+      "lines": 1159,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 32,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K11_Active_Neural/README.md",
+      "kind": "md",
+      "bytes": 5683,
+      "sha256": "c809a11bb2885aab4da1f94889afb26045af47c1427963791b5e8c8bed3ae034",
+      "encoding": "utf-8",
+      "lines": 80,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 2,
+      "zero_width_lines": 0,
+      "max_line_length": 500,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K11_Active_Neural/base-model.json",
+      "kind": "json",
+      "bytes": 5352,
+      "sha256": "524ca681b1db3943a0374d75aa698063d2a504ea4d556ce7da9788d7e57e0891",
+      "encoding": "utf-8",
+      "lines": 463,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 30,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K11_Active_Neural/expand.js",
+      "kind": "js",
+      "bytes": 3255,
+      "sha256": "a196cbee74349e83c65e117a68f1a9c291c83fd759a5552c276aae053129d18c",
+      "encoding": "utf-8",
+      "lines": 73,
+      "line_endings": "crlf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 92,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K11_Active_Neural/learner.js",
+      "kind": "js",
+      "bytes": 4934,
+      "sha256": "42f878abb3945b4df7bf158e5b06778dbe53a1d8b2e85a41ef10be63056c3a68",
+      "encoding": "utf-8",
+      "lines": 109,
+      "line_endings": "crlf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 137,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K11_Active_Neural/network.js",
+      "kind": "js",
+      "bytes": 4978,
+      "sha256": "c39620de03f992c0b0d31edcfbe7ba61c98e53699d07534448fe8e25656bc9d1",
+      "encoding": "utf-8",
+      "lines": 103,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 132,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K11_Active_Neural/thrice.json",
+      "kind": "json",
+      "bytes": 6659,
+      "sha256": "b409e0cdfeccf94070671fb4cad15d5e0d3b08228972ed09b1a53ee66e1f3abb",
+      "encoding": "utf-8",
+      "lines": 669,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 32,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K11_Active_Neural/twice.json",
+      "kind": "json",
+      "bytes": 5961,
+      "sha256": "598866f1aab0ebf8b9868965e8908036a2c8e40039ad9a571930a6ebf78661c7",
+      "encoding": "utf-8",
+      "lines": 597,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 32,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K12_Ownership_Neural/README.md",
+      "kind": "md",
+      "bytes": 6209,
+      "sha256": "8ea4e201a82baf93ab974e1b78136808c6c77ad584764a82f9da1174b89f539c",
+      "encoding": "utf-8",
+      "lines": 77,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 567,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K12_Ownership_Neural/claim.json",
+      "kind": "json",
+      "bytes": 149231,
+      "sha256": "370d11c1951ad9397dad86f83e6b35930eddc07222b9c4b67b99f9494c6e642a",
+      "encoding": "utf-8",
+      "lines": 9798,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 27,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K12_Ownership_Neural/model.json",
+      "kind": "json",
+      "bytes": 146875,
+      "sha256": "445bb2080f249803fc73d0bdb99ebc531e40e7d69c9f0714788038712e147eb6",
+      "encoding": "utf-8",
+      "lines": 9641,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 27,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/K12_Ownership_Neural/runtime.js",
+      "kind": "js",
+      "bytes": 4859,
+      "sha256": "2017d66ae3a56eed0e1e5e279aad6607550a9785ab7422953f9b8af1719259a3",
+      "encoding": "utf-8",
+      "lines": 98,
+      "line_endings": "crlf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 144,
+      "checks": [
+        "utf8",
+        "lines",
+        "node-syntax"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "upgrades/neural_research_kits/vendor/vendor_manifest.json",
+      "kind": "json",
+      "bytes": 19435,
+      "sha256": "031c4067075ec7464202c1eb6b6bb892cb20ad9fb7b3abd71b55bb01305d3ad9",
+      "encoding": "utf-8",
+      "lines": 482,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 115,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS_NEURAL_UPGRADE.txt",
+        "upgrades/neural_research_kits/SHA256SUMS_UPGRADE.txt"
+      ]
+    },
+    {
+      "path": "validation/phase_0.json",
+      "kind": "json",
+      "bytes": 2978,
+      "sha256": "5ffbd63a8dc9175fe2c0919c4a194d095e783b384b1f77dbd3d17894b4846ab4",
+      "encoding": "utf-8",
+      "lines": 61,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 443,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "validation/phase_0_report.md",
+      "kind": "md",
+      "bytes": 2022,
+      "sha256": "7692934d44255abdebb609a986e54d85943b1abd72beac7d9b1866d2ba129666",
+      "encoding": "utf-8",
+      "lines": 42,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 433,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "validation/phase_1.json",
+      "kind": "json",
+      "bytes": 2708,
+      "sha256": "79e2008dc5e0acb6d742fdcd156a9b5d71cfaa771b73fcf841ed4c2fa8b78b3a",
+      "encoding": "utf-8",
+      "lines": 55,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 295,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "validation/phase_1_report.md",
+      "kind": "md",
+      "bytes": 1946,
+      "sha256": "fb81880ffd91ab8a9c0addb38496406b99f39bc20d7615f5b60dc7b2854989c2",
+      "encoding": "utf-8",
+      "lines": 42,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 285,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "validation/phase_2.json",
+      "kind": "json",
+      "bytes": 2882,
+      "sha256": "c81277ed59bf85dfe5c14038c3db5cb2d2c8a55b316e101780ac1cdd00c3876a",
+      "encoding": "utf-8",
+      "lines": 55,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 443,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "validation/phase_2_report.md",
+      "kind": "md",
+      "bytes": 2024,
+      "sha256": "624e2aad110425f5dd0523ff0a1b2568f1c17bec116fcda8565e1c7997c47dae",
+      "encoding": "utf-8",
+      "lines": 42,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 433,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "validation/phase_3.json",
+      "kind": "json",
+      "bytes": 2657,
+      "sha256": "61be854bd964410e2e18ab4c342f5d9a1eaf477a280ab1f49a6215542cbbf1ef",
+      "encoding": "utf-8",
+      "lines": 55,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 2,
+      "zero_width_lines": 0,
+      "max_line_length": 295,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "validation/phase_3_report.md",
+      "kind": "md",
+      "bytes": 1891,
+      "sha256": "ee2eeda354bd390de5d27fc1cb0c0a44f7a0d0fe454f102780e2f7394060c443",
+      "encoding": "utf-8",
+      "lines": 42,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 2,
+      "zero_width_lines": 0,
+      "max_line_length": 285,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "validation/phase_4.json",
+      "kind": "json",
+      "bytes": 2760,
+      "sha256": "fd8c91256f2ed706f8385991992180fcde1beebe34a39e5bdd7752b1700e3a5b",
+      "encoding": "utf-8",
+      "lines": 55,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 443,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "validation/phase_4_report.md",
+      "kind": "md",
+      "bytes": 1980,
+      "sha256": "88488b455861dcd3b1bc1b811c9c377db6818f20b3f56bd77c9c616732321bb7",
+      "encoding": "utf-8",
+      "lines": 42,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 433,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "validation/phase_5.json",
+      "kind": "json",
+      "bytes": 2368,
+      "sha256": "c0d36530136f7d692b4114e65fb68fc05793d8cba7dc423d2334a3b6d532d996",
+      "encoding": "utf-8",
+      "lines": 57,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 186,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "validation/phase_5_report.md",
+      "kind": "md",
+      "bytes": 1729,
+      "sha256": "9bcf99055a9a42bf9f1c062406a8e34e221d6462ef2b05dc4e820de5c159cce1",
+      "encoding": "utf-8",
+      "lines": 42,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 1,
+      "zero_width_lines": 0,
+      "max_line_length": 216,
+      "checks": [
+        "utf8",
+        "lines",
+        "markdown-fences"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "validation/replay.json",
+      "kind": "json",
+      "bytes": 817,
+      "sha256": "9e3d2f3168eaeadf617d1153dd3d2fa817fad6f624f1ceb671a64175962fb177",
+      "encoding": "utf-8",
+      "lines": 30,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 113,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "validation/replay_baseline.json",
+      "kind": "json",
+      "bytes": 4151,
+      "sha256": "5bf7e7600f28d4b93e61277780bf29ee0ae6dfa89102d4acd26c1df3fced0f58",
+      "encoding": "utf-8",
+      "lines": 85,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 205,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "verification/replay/run1/digest.json",
+      "kind": "json",
+      "bytes": 274,
+      "sha256": "c6a8c18ef3aba64e0267bc750c6c354b3d6b675dcf27feb9ef2f4ee1da0433f2",
+      "encoding": "utf-8",
+      "lines": 9,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 88,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "verification/replay/run2/digest.json",
+      "kind": "json",
+      "bytes": 274,
+      "sha256": "a724dc6ab34ee4598132cf59aad7a2688acb230d2a8f3d359a077051b63a1893",
+      "encoding": "utf-8",
+      "lines": 9,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 88,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "path": "verification/replay/run3/digest.json",
+      "kind": "json",
+      "bytes": 274,
+      "sha256": "03f2c5b5132793d348f7910410d2f58deba69c1f25e50eb5e9c0d868c9a88d03",
+      "encoding": "utf-8",
+      "lines": 9,
+      "line_endings": "lf",
+      "has_bom": false,
+      "lines_with_tabs": 0,
+      "trailing_ws_lines": 0,
+      "non_ascii_lines": 0,
+      "zero_width_lines": 0,
+      "max_line_length": 88,
+      "checks": [
+        "utf8",
+        "lines",
+        "strict-json"
+      ],
+      "status": "ok",
+      "issue_count": 0,
+      "warning_count": 0,
+      "accounted_by": [
+        "SHA256SUMS.txt"
+      ]
+    }
+  ]
+}
