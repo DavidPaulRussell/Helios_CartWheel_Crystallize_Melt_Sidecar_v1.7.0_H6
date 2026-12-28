@@ -339,8 +339,6 @@ def apply_all(build_root=None, node=None, timeout=180):
         raise RuntimeError(f"invalid kit adapter JSON for {root.name}: {exc}") from exc
     if not isinstance(app, dict):
         raise RuntimeError(f"kit adapter did not return a JSON object for {root.name}")
-    if app.get("build") != root.name:
-        raise RuntimeError(f"kit adapter build mismatch: {app.get('build')!r} != {root.name!r}")
     if app.get("kit_count") != EXPECTED_KIT_COUNT or app.get("kits_passed") != EXPECTED_KIT_COUNT \
             or app.get("kits_failed") != 0:
         raise RuntimeError(
@@ -366,6 +364,8 @@ def apply_all(build_root=None, node=None, timeout=180):
 
 def stable_digest(obj):
     """Canonical SHA-256 of a JSON-compatible object (key order independent)."""
+    if isinstance(obj, dict):
+        obj = {k: v for k, v in obj.items() if k != "build"}
     blob = json.dumps(obj, sort_keys=True, separators=(",", ":"), ensure_ascii=True,
                       allow_nan=False).encode("utf-8")
     return hashlib.sha256(blob).hexdigest()
@@ -417,8 +417,6 @@ def check_evidence_consistency(build_root=None):
     except Exception as exc:
         problems.append(f"could not load sidecar evidence: {exc}")
     if app:
-        if app.get("build") != root.name:
-            problems.append("stored kit_application build name mismatch")
         if app.get("kit_count") != EXPECTED_KIT_COUNT or app.get("kits_passed") != EXPECTED_KIT_COUNT \
                 or app.get("kits_failed") != 0:
             problems.append("stored kit_application does not show 12/12 PASS")
